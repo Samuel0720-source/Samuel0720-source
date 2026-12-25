@@ -1,8 +1,18 @@
 # Samuel Koo
 
-Biomedical Engineering (Co-op) at the University of Waterloo. I build software that measures, simulates and keeps two sides in agreement, and I validate it against rules written before the data.
+Biomedical Engineering (Co-op) at the University of Waterloo. I build search tools, medical prototypes and simulations. I test where they fail and share the results.
+
+[Portfolio](https://samuel-koo.vercel.app/) · [Software and data projects](https://samuel-koo.vercel.app/?focus=sw#projects)
 
 ## Projects
+
+**[ClearCart](https://clearcart-beta.vercel.app/)** · [compare rankings](https://clearcart-beta.vercel.app/compare?q=Bluetooth%20mouse%20under%20%2425) · [test results](https://clearcart-beta.vercel.app/about#results)
+
+For “Bluetooth mouse under $25,” the original engine ranked a $25.99 listing third. I combined keyword and vector search with price and connection checks across 3,729 listings. The browser demo lets you explore the catalog. The comparison replays the Python engine’s rankings.
+
+In 190 results from 19 feasible searches, budget violations fell from **45 to 0**. Relevance (nDCG@10) fell from 0.870 to 0.750 across all 30 searches. A language model wrote and graded the test.
+
+`Python` `FastAPI` `BM25` `MiniLM` `FAISS` `JavaScript`
 
 **[Camera Hand-Symptom Checker](https://github.com/Samuel0720-source/finger-color)** · [live](https://finger-color.vercel.app)
 A browser app that checks hand symptoms for Raynaud's, trigger finger and carpal tunnel with a phone camera (MediaPipe hand landmarks, CIELAB colour change, 3D joint angles) against published clinical criteria. Pre-registered validation: a 3-person pilot against a goniometer, with the failed pass rules reported as they are.
